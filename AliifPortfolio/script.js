@@ -66,7 +66,7 @@ const projects = [
     image: "Images/CosmicCrush2.png",
     demo: "https://play.unity.com/en/games/50b89f11-9928-4817-a6b0-88e283c2096c/cosmic-crush-2",
     code: "",
-    video: "Videos/252292L_Aliif_CosmicCrush.mp4",
+    video: "https://youtu.be/oS0siSHV1AI",
     featured: true
 
   },
@@ -113,7 +113,7 @@ const projects = [
     about: "A 3D bowling simulation created during a two-week, intensive end-of-semester group project themed around carnivals. Players can bowl, earn points, and spend in-game money at a vending machine. A follow camera tracks the bowling ball as it travels down the lane.",
     learned: "I gained experience implementing 3D gameplay mechanics, camera behaviour, scoring, and in-game currency systems. The project used a framework provided by our lecturer, allowing us to focus on developing the game itself. Working in a group under a tight deadline also strengthened my collaboration and time management skills.",
     image: "Images/SceneBowling.png",
-    video: "Videos/252292L_Aliif_WIUSceneBowling.mp4"
+    video: "https://youtu.be/JWhE2RugQTU"
   },
   {
     id: "2d-level-design",
@@ -171,8 +171,24 @@ const projects = [
     about: "A 3D shooter demo, consisting of 5 guns, Assult Rifle, Burst Pistol, Shotgun, Rocket Launcher, Grenade Launcher. Also has wall running and destructables.",
     learned: "I learnt more about raycasting, how to implement effects like Bullet holes/decals, particle effects, wall running and other movement options",
     image: "Images/252292L_Aliif_3DGEngApp.png",
-    video: "Videos/252292L_Aliif_3DGAppA1.mp4",
+    video: "https://youtu.be/begIz51F5Pw",
   },
+  
+  {
+    id: "perfect-cadence",
+    cat: "personal",
+    title: "Perfect Cadence (In Progress)",
+    desc: "A music theory quiz website with selectable grades, topics and timers.",
+    tags: ["HTML", "CSS", "JavaScript", "Music Theory"],
+    about: "Perfect Cadence is a web-based quiz for practising music theory. Users can select a grade (ABRSM) from 1 to 8, filter by topic, choose the number of questions and set a time limit or turn the timer off. Questions are shuffled, each answer is followed by an explanation, and the final score is shown at the end. The project is still in development.",
+    learned: "I am learning to build an interactive interface by creating and updating page elements with JavaScript. I have practised handling user events, filtering and shuffling question data, managing quiz state and using timers to limit each question.",
+    image: "Images/PerfectCadence.png",
+    images: [
+      "Images/PerfectCadence.png",
+      "Images/PerfectCadence2.png"
+    ]
+  },
+
   {
     id: "game-tracker-app",
     cat: "school",
